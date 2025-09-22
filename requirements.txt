@@ -1,0 +1,13 @@
+# Lawmesh MCP Server Dependencies
+# Core MCP and web framework dependencies
+fastmcp>=2.12.3
+httpx>=0.28.1
+uvicorn>=0.36.0
+python-dotenv>=1.1.1
+
+# MCP protocol support
+mcp[cli]>=1.14.1
+
+# Optional: For development and testing
+# pytest>=7.0.0
+# pytest-asyncio>=0.21.0

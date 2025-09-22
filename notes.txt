@@ -1,0 +1,4 @@
+-API Integrations
+ - Caselaw Access Project (CAP): Case law data 
+ - OpenStates v3 API: State-level legislative data 
+ - LegiScan API: Federal and state legislative information
